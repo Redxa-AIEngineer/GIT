@@ -6,8 +6,7 @@ This repository contains beginner-friendly Python programs covering fundamental 
 - Variables
 - Data Types
 - Input & Output
-- Operators
-- Conditional Statements
+- Operators and Comments
 
 ## Author
 
